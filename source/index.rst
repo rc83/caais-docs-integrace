@@ -2,10 +2,10 @@
 Dokumentace CAAIS
 =================
 
-*Tato dokumentace je určena správcům AIS a systémovým integrátorům.* |docs|_ *naleznete přímo v CAAIS.*
+*Tato dokumentace je určena správcům AIS a systémovým integrátorům. Uživatelé a lokální administrátoři naleznou potřebné informace v* |docs|_
 
-.. _docs: https://caais.gov.cz#napoveda
-.. |docs| replace:: *Uživatelskou dokumentaci*
+.. _docs: https://docs.caais.gov.cz/prirucka/
+.. |docs| replace:: *uživatelské příručce.*
 
 .. toctree::
    :maxdepth: 1
