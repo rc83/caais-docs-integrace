@@ -1,0 +1,13 @@
+<samlp:LogoutResponse
+    xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"
+    xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion"
+    Version="2.0"
+    Destination="http://localhost:5000/saml-logout"
+    ID="_feedfeed-1111-4abc-b206-fd2cdbc43474" 
+    InResponseTo="_cafecafe-1111-4abc-895c-555e3d9d5403"
+    IssueInstant="2026-08-01T20:30:30Z">
+  <saml:Issuer xmlns="urn:oasis:names:tc:SAML:2.0:assertion">https://rest-webauthenticationapplication.caais-test-ext.gov.cz/</saml:Issuer>
+  <samlp:Status>
+    <samlp:StatusCode Value="urn:oasis:names:tc:SAML:2.0:status:Success"></samlp:StatusCode>
+  </samlp:Status>
+</samlp:LogoutResponse>

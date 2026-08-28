@@ -1,0 +1,31 @@
+<samlp:AuthnRequest
+    xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"
+    xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion"
+    xmlns:eidas="http://eidas.europa.eu/saml-extensions"
+    Version="2.0" 
+    ID="_cafecafe-0000-4abc-baec-4987b0abd93a"
+    IssueInstant="2026-08-01T20:00:15Z"
+    Destination="https://rest-externalsaml2api.caais-test-ext.gov.cz/samlAuthnRequest"
+    AssertionConsumerServiceURL="http://localhost:5000/saml-login">
+
+    <saml:Issuer>Example_AIS</saml:Issuer>
+
+    <samlp:Extensions>
+        <eidas:SPType>public</eidas:SPType>
+            <eidas:RequestedAttributes>
+            <eidas:RequestedAttribute
+                Name="Username"
+                NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:unspecified"
+                isRequired="false"/>
+            <eidas:RequestedAttribute
+                Name="http://www.stork.gov.eu/1.0/eMail"
+                NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri"
+                isRequired="false">
+        </eidas:RequestedAttributes>
+    </samlp:Extensions>
+          
+    <samlp:RequestedAuthnContext Comparison="minimum">
+        <saml:AuthnContextClassRef>http://eidas.europa.eu/LoA/substantial</saml:AuthnContextClassRef>
+    </samlp:RequestedAuthnContext>
+
+</samlp:AuthnRequest>

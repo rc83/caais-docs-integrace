@@ -1,0 +1,10 @@
+<samlp:LogoutRequest
+    xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol"
+    xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" 
+    Version="2.0" 
+    ID="_cafecafe-1111-4abc-895c-555e3d9d5403" 
+    IssueInstant="2026-08-01T20:30:15Z"
+    Destination="https://rest-externalsaml2api.caais-test-ext.gov.cz/samlLogout">
+  <saml:Issuer>Example_AIS</saml:Issuer>
+  <saml:NameID>deadbeef-0000-4abc-831c-e2b7b123a339</saml:NameID>
+</samlp:LogoutRequest>
