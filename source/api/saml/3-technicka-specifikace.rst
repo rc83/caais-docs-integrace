@@ -339,7 +339,22 @@ Po dešifrování se element ``EncryptedAssertion`` podle pravidel XML‑Enc nah
 NameId
 ------
 
-Pro jednoznačnou identifikaci přihlašovaného uživatele obsahuje element ``NameId`` BSI (UUID) profilu uživatele. Toto chování odpovídá výchozímu nastavení formátu ``NameId`` :abbr:`persistent (urn:oasis:names:tc:SAML:2.0:nameid-format:persistent)`. Kvůli kompatibilitě jest lze v konfiguraci jednotlivého AIS změnit formát pro ``NameId`` na :abbr:`email (urn:oasis:names:tc:SAML:2.0:nameid-format:email)` – pak ``NameId`` obsahuje pseudo e-mailovou adresu ve tvaru *BSI␣profilu␣uživatele@profile.caais.gov.cz*. Změna se promítne do :ref:`api_saml:autokonfigurace_ais`.
+Pro jednoznačnou identifikaci přihlašovaného uživatele obsahuje element ``NameId`` BSI (UUID) profilu uživatele. Toto chování odpovídá výchozímu nastavení formátu ``NameId`` :abbr:`persistent (urn:oasis:names:tc:SAML:2.0:nameid-format:persistent)`.
+
+Kvůli kompatibilitě jest lze v konfiguraci jednotlivého AIS změnit formát pro ``NameId`` na :abbr:`email (urn:oasis:names:tc:SAML:2.0:nameid-format:email)` – pak ``NameId`` obsahuje pseudo e-mailovou adresu ve tvaru *BSI␣profilu␣uživatele@profile.caais.gov.cz*. Změna nastavení se promítne do :ref:`api_saml:autokonfigurace_ais`.
+
+Konkrétní formát hodnoty ``NameId`` je možné vyžádat i explicitně atributem ``<NameIDPolicy>`` v *AuthnRequest*. Takto vyžádaný formát má přednost před nastavením v konfiguraci AIS v CAAIS a ``<NameId>`` se vrací v *Response* ve vyžádaném formátu.
+
+.. list-table:: Podporované NameIDPolicy
+   :name: api_saml:nameid_format
+   :header-rows: 1
+
+   * - Formát
+     - Identifikátor
+   * - persistent
+     - `urn:oasis:names:tc:SAML:2.0:nameid-format:persistent`
+   * - email
+     - `urn:oasis:names:tc:SAML:2.0:nameid-format:email`
 
 
 .. _api_saml:response_attrs:
