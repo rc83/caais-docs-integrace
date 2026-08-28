@@ -10,3 +10,4 @@ Průvodce konfigurace AIS
    oidc
    saml
    jip
+   import
