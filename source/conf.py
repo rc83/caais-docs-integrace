@@ -8,8 +8,8 @@
 
 project = 'CAAIS'
 copyright = '2026 Digitální a informační agentura'
-author = 'Richard Chudoba (DIA); Milan Babic (NAKIT)'
-release = '2.18'
+author = 'Richard Chudoba (DIA); Vojtěch Art (DIA); Milan Babic (NAKIT)'
+release = '2.28'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
