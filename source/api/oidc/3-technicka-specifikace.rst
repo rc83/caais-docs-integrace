@@ -212,7 +212,7 @@ AIS definuje při žádosti o přihlášení parametr ``scope``, skrze který 
 
        "Činnostní role"."kód" (ActivityRole.code)
    * - Zkratka subjektu
-     - legal_entity_shorcut
+     - legal_entity_shortcut
      - subject
      - "Subjekt"."zkratka" (Subject.shortcut)
    * - IČO subjektu
