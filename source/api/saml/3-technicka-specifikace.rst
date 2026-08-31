@@ -43,7 +43,7 @@ V autokonfiguračním souboru s metadaty jsou obsaženy informace o endpointe
    * - ``SingleLogoutService``
      - Endpoint pro odhlášení. Je podporována vazba *HTTP-Redirect binding* a *HTTP-POST binding*.
    * - ``Attribute``
-     - Element obsahující informace o atributu uživatele, který se vrací v SAML response. Ve výchozím nastavení vrací systém CAAIS pouze takovou sadu atributů, o které je explicitně požádán v SAML requestu – automaticky se tedy nevrací kompletní seznam atributů; toto chování lze nicméně :ref:`změnit v konfiguraci AIS<api_saml:attrs_aliasing>`.
+     - Element obsahující informace o atributu uživatele, který se vrací v *Response*. Ve výchozím nastavení vrací systém CAAIS pouze takovou sadu atributů, o které je explicitně požádán v *AuthnRequestu* – automaticky se tedy nevrací kompletní seznam atributů; toto chování lze nicméně :ref:`změnit v konfiguraci AIS<api_saml:attrs_aliasing>`.
 
 
 .. _api_saml:autokonfigurace_ais:
@@ -51,7 +51,7 @@ V autokonfiguračním souboru s metadaty jsou obsaženy informace o endpointe
 Metadata dle konfigurace AIS
 ----------------------------
 
-Pokud již máte v CAAIS založenou konfiguraci AIS, je vhodnější použít specifickou URL s metadaty, která zohledňují obsah konfigurace a odlišnosti od výchozích hodnot.
+Pokud již máte v CAAIS založenou konfiguraci AIS, je vhodnější použít specifickou URL s metadaty, která zohledňují obsah konfigurace a její odlišnosti od výchozích hodnot.
 
 .. list-table::
    :name: api_saml:ais_metadata_url
@@ -65,9 +65,9 @@ Pokud již máte v CAAIS založenou konfiguraci AIS, je vhodnější použít s
      - https://rest-externalsaml2api.caais.gov.cz/samlIdpMetadata.xml?aisId=CAAIS_GUI
 
 Pokud jste připojeni do Centrálního místa služeb (CMS), použijete místo domény **gov.cz** doménu **cms2.cz**.
-``CAAIS_GUI`` nahraďte identifikátorem (zkratkou) své konfigurace AIS v CAAIS.
+``CAAIS_GUI`` nahradíte identifikátorem (zkratkou) své konfigurace AIS v CAAIS.
 
-V metadatech zobrazují pouze ty atributy, které nemají nastaveno automatické odesílání v konfiguraci AIS v CAAIS; zobrazují se tedy jen ty atributy, o jejichž zaslání je nutné explicitně žádat v *AuthnRequest*.
+V metadatech se zobrazují pouze ty atributy, které nemají nastaveno automatické odesílání v konfiguraci AIS v CAAIS; zobrazují se tedy jen ty atributy, o jejichž zaslání je nutné explicitně žádat v *AuthnRequest*.
 
 
 .. _api_saml:bindigs:
@@ -118,7 +118,7 @@ Limit na délku URL, kterou je ještě schopen zpracovat webový server, předst
 
 Binding u *Response* nemusí být stejný jako binding u jejího *AuthnRequest*, ale lze jej řídit atributem ``ProtocolBinding`` v ``AuthnRequest``. Binding u *LogoutResponse* vždy odpovídá použitému binding u jejího *LogoutRequest*.
 
-CAAIS vyžaduje, aby všechny požadavky AIS na CAAIS byly podepsané pomocí certifikátu, který je uveden v konfiguraci AIS v CAAIS. Sám pak odpovědi vrací podepsané svým certifikátem zveřejněným v metadatech.
+CAAIS vyžaduje, aby všechny SAML požadavky AIS byly podepsané pomocí certifikátu, který je uveden v konfiguraci AIS v CAAIS. CAAIS pak vrací odpovědi podepsané svým certifikátem zveřejněným v metadatech.
 
 
 .. _api_saml:bindigs:redirect:
