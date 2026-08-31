@@ -183,6 +183,10 @@ XML požadavku je před vložením do parametru ``SAMLRequest`` nejprve podepsá
 
 Odpověď je předávána analogicky, jen místo atributu ``SAMLRequest`` je použit atribut ``SAMLResponse``.
 
+.. admonition:: Povinné vložení podpisového certifikátu
+   :class: warning
+
+   CAAIS – v odchylce od specifikace *XML-DSig* – stanovuje povinnost zahrnout do podpisu také embedded X.509 certifikát. Element ``Signature`` proto musí obsahovat element ``KeyInfo``, v němž je uveden element ``X509Data`` obsahující *Base64*‑kódovaný certifikát odpovídající použitému podpisovému klíči.
 
 
 .. _api_saml:login_url:
