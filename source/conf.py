@@ -43,3 +43,4 @@ html_static_path = [
 html_css_files = [
     'custom.css',
 ]
+html_favicon = "_static/favicon.png"
